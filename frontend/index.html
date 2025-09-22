@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetAmigo - Seu Pet Shop Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Concert+One&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" style="background: #fff;">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <h1 class="logo" style="font-family: 'Concert One', cursive; color: #161616; font-size: 2.2rem;">PetAmigo</h1>
+            <button class="btn-login" id="btnLogin" style="background: #161616; color: #fff; border: none; padding: 0.7rem 2rem; border-radius: 5px; font-family: 'Roboto', sans-serif; font-size: 1rem; cursor: pointer;">Login</button>
+        </div>
+    </header>
+
+    <!-- Menu de Navegação -->
+    <nav class="navigation" style="border-top: 2px solid #161616; border-bottom: 2px solid #161616; background: #fff;">
+        <div class="container">
+            <ul class="nav-menu" style="display: flex; justify-content: center; gap: 2.5rem; list-style: none; padding: 1rem 0;">
+                <li><a href="#" data-section="home" class="nav-link active" style="text-decoration: none; color: #161616; font-weight: 500; font-family: 'Roboto', sans-serif;">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Home Section -->
+            <section id="home" class="content-section active">
+                <div class="grid" id="pets-caes">
+                    <div class="pet-card card">
+                        <img src="assets/img/Bulldog Francês.jpeg" alt="Bulldog Francês" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Bulldog Francês</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Yorkshire.jpeg" alt="Yorkshire" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Yorkshire</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Pastor Alemão.jpeg" alt="Pastor Alemão" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Pastor Alemão</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Labrador.jpeg" alt="Labrador" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Labrador</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Husky Siberiano.jpeg" alt="Husky Siberiano" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Husky Siberiano</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Golden Retriever.jpeg" alt="Golden Retriever" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Golden Retriever</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Gato Siamês.jpeg" alt="Gato Siamês" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Gato Siamês</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pet-card card">
+                        <img src="assets/img/Gato Persa.jpeg" alt="Gato Persa" class="pet-img card-image">
+                        <div class="card-content">
+                            <h4 class="card-title">Gato Persa</h4>
+                            <div class="card-actions">
+                                <span class="action-item"><img src="assets/icons/coração.svg" class="icon like-icon" alt="Curtir"><span>0</span></span>
+                                <span class="action-item"><img src="assets/icons/chat.svg" class="icon" alt="Comentar"><span>0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: #161616; color: #fff;">
+        <div class="container">
+            <div class="footer-content" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+                <h3 class="footer-logo" style="font-family: 'Concert One', cursive; color: #fff;">PetAmigo</h3>
+                <div class="social-icons" style="display: flex; gap: 1.5rem;">
+                    <img src="assets/icons/twitter.svg" alt="Twitter" class="social-icon" style="width: 28px; height: 28px; filter: brightness(0) invert(1);">
+                    <img src="assets/icons/instagram.svg" alt="Instagram" class="social-icon" style="width: 28px; height: 28px; filter: brightness(0) invert(1);">
+                    <img src="assets/icons/youtube.svg" alt="YouTube" class="social-icon" style="width: 28px; height: 28px; filter: brightness(0) invert(1);">
+                    <img src="assets/icons/tiktok.svg" alt="TikTok" class="social-icon" style="width: 28px; height: 28px; filter: brightness(0) invert(1);">
+                </div>
+                <p class="copyright" style="color: #fff;">Copyright - 2024</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" class="btn-cancel" id="btnCancel">Cancelar</button>
+                    <button type="submit" class="btn-enter">Entrar</button>
+                </div>
+                <div id="loginError" class="error-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Interação -->
+    <div id="interactionModal" class="modal">
+        <div class="modal-content interaction-modal">
+            <div class="modal-header">
+                <h3 id="itemName"></h3>
+                <button class="close-btn" id="closeInteraction">&times;</button>
+            </div>
+            <div class="modal-body">
+                <img id="itemImage" src="assets/pets/cachorro1.jpg" alt="" class="modal-image">
+                <div class="interaction-area">
+                    <div class="interaction-stats">
+                        <div class="stat-item">
+                            <img src="assets/icons/coração.svg" alt="Curtir" class="icon like-icon" id="modalLikeBtn">
+                            <span id="modalLikeCount">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <img src="assets/icons/chat.svg" alt="Comentar" class="icon">
+                            <span id="modalCommentCount">0</span>
+                        </div>
+                    </div>
+                    <div class="comments-section">
+                        <div id="commentsList" class="comments-list"></div>
+                        <div class="comment-input">
+                            <img src="assets/icons/chat.svg" alt="Chat" class="icon">
+                            <input type="text" id="commentText" placeholder="Adicionar um comentário...">
+                            <img src="assets/icons/send.svg" alt="Enviar" class="icon send-icon" id="sendComment">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
